@@ -1,0 +1,26 @@
+# Terraform state — never commit these
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# Variable files — contain secrets (SSH keys, passwords)
+terraform.tfvars
+*.tfvars
+!*.tfvars.example
+
+# Plan files
+*.tfplan
+*.plan
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive output
+*.pem
+*.key

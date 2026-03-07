@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and fill in your SSH key
+
+resource_group_name = "rg-it-stack-lab-single"
+location            = "eastus"
+admin_username      = "itstack"
+vm_size             = "Standard_D8s_v4"  # 8 vCPU / 32 GB — ~$0.38/hr
+                                          # Upgrade to Standard_E16s_v4 for ~$1.01/hr (all services)
+os_disk_size_gb     = 128
+auto_shutdown_time  = "2200"             # 10pm UTC daily
+
+# Paste your SSH public key (contents of ~/.ssh/id_rsa.pub)
+ssh_public_key = "ssh-rsa AAAA..."
